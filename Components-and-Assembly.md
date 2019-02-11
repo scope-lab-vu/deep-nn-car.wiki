@@ -10,16 +10,16 @@ The Electronic Speed Controller (ESC) allows voltage isolation and high current 
 We have rewired the components onboard the car to be controlled by RPi3, and we have decoupled the receiver connections and the antenna, so we cannot control the RC car with the transmitter. The speed and steering control wiring is connected to the GPIO of RPi3, which reserves two GPIO pins to generate Pulse Width Modulation (PWM) signals that are used to control the motors of the car. For the servomotor, a duty cycle range of (10,20) corresponds to a continuous steering angle of (-30\textdegree,30\textdegree) and for the Titan 12T 550 motor, we operate within the PWM range of (15,15.8) which corresponds to a vehicle speed range of (0,1) m/s approximately. 
 
 ***Rewiring DeepNNCar***
-The rewiring of the radio system is shown in the figure below. The integrity of the original system, by in large, is maintained. The biggest difference between the original circuit schematic and DeepNNCar is the inclusion of the RPi3 and its peripherals (camera, slot-type IR speed sensor, and USB drive). The RPi3 functionally replaces the TQ Top Qualifier RC Receiver that previously generated PWM controls for the two on-board motors, although the TQ Top Qualifier's channels are still used for connection points. In addition, a voltage regulator and two parallel capacitors are used to isolate the steering servos and dampen the noise produced by the two motors. The schematic of the connections on the car are shown in the figure below:
+The rewiring of the radio system is shown in the figure below. The integrity of the original system, by in large, is maintained. The biggest difference between the original circuit schematic and DeepNNCar is the inclusion of the RPi3 and its peripherals (camera, slot-type IR speed sensor, and USB drive). The RPi3 functionally replaces the TQ Top Qualifier RC Receiver that previously generated PWM controls for the two onboard motors, although the TQ Top Qualifier's channels are still used for connection points. In addition, a voltage regulator and two parallel capacitors are used to isolate the steering servos and dampen the noise produced by the two motors. The schematic of the connections on the car are shown in the figure below:
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/pinschematic.png" align="center" width="700" height="500">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/pinschematic.png" align="center" width="700" height="600">
 </p>
 
 The actual wiring on DeepNNCar with labels are shown in the figure below. As seen the RPi3 is mounted on the top of the battery compartment, and it is powered by a portable power supply (not seen) at the rear bumper. The circuit isolating the steering servos is also shown in the figure. The IR Optocoupler is powered by RPi3, and it is also wired to GPIO21 which collects the digital output from the sensor for the RPM measurement, which is then used for speed calculation.
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/car_wiring.jpg" align="center" width="700" height="400">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/car_wiring.png" align="center" width="700" height="400">
 </p>
 
 
