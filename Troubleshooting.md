@@ -9,8 +9,8 @@ It is always advised to look for the hardware wiring onboard. It is also recomme
 
 **2) Issue**: The car suddenly stops moving even after applying PWM.
 
-**Fix**: As the battery runs low there is a voltage drop and it will not be able to run the Titan motor and the car remains unmoved even when PWM is applied. This is an indication that the battery has to be charged. At this point we do not have any mechanism to indicate if the battery is running low.
-\end{enumerate}
+**Fix**: As the battery runs low there is a voltage drop and it will not be able to run the Titan motor and the car remains unmoved even when PWM is applied. This is an indication that the battery has to be charged. At this point, we do not have any mechanism to indicate if the battery is running low.
+
 
 # Software Issues
 Try to perform regular Ubuntu updates and also upgrade packages using the following commands:
