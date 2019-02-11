@@ -19,8 +19,23 @@ The rewiring of the radio system is shown in the figure below. The integrity of 
 The actual wiring on DeepNNCar with labels are shown in the figure below. As seen the RPi3 is mounted on the top of the battery compartment, and it is powered by a portable power supply (not seen) at the rear bumper. The circuit isolating the steering servos is also shown in the figure. The IR Optocoupler is powered by RPi3, and it is also wired to GPIO21 which collects the digital output from the sensor for the RPM measurement, which is then used for speed calculation.
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/car_wiring.png" align="center" width="700" height="350">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/car_wiring.png" align="center" width="600" height="350">
 </p>
+
+# Sensors on DeepNNCar
+USB powered Webcamera and IR Opto-coupler are the two sensors used to drive the DeepNNCar.
+
+***Camera***: Creative Live! Cam Sync HD 720P Webcam is the USB powered (from RPi3) camera which is mounted in front of the car to collect images of the front view, especially the track. The lens of this camera is fitted with a fish eye lens to get a wider field of view. The camera captures images at 30 FPS with a resolution of 320x240x3 (320x240 RGB pixels). 
+
+***IR Opto-Coupler speed sensor***: This sensor is used to measure the RPM of the car, once the wheel finishes a rotation, the sensor which is connected to the RPi GPIO21 raises an interrupt whenever one complete rotation of the wheel is complete. From this, we can calculate the time taken between two interrupts using the time library (python). The callback function for the speed calculation is discussed in the PinController.py script.
+
+The setup of this sensor is shown in the figure below. The opto-coupler is attached close to the rear wheel, and we have a protruding piece of plastic, which cuts the opto-coupler slot. Once the plastic piece cuts the opto-coupler slot, the digital pulse is sent to the GPIO which uses the callback function to calculate the time for speed calculation.
+
+<p align="center">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/sensors.png" align="center" width="500" height="400">
+</p>
+
+
 
 
 
