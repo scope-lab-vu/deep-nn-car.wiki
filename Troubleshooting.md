@@ -1,7 +1,7 @@
 In this section, we discuss some of the common problems that arise while using the DeepNNCar setup. 
 
 # Hardware Issues
-It is always advised to look for the hardware wiring onboard. It is also recommended to strictly follow the wiring as shown in the [rewiring section]() and most importantly the ground to the RPi3 has to be correctly connected or it could burn the RPi3.
+It is always advised to look for the hardware wiring onboard. It is also recommended to strictly follow the wiring as shown in the [rewiring section](https://github.com/scope-lab-vu/deep-nn-car/wiki/Components-and-Assembly) and most importantly the ground to the RPi3 has to be correctly connected or it could burn the RPi3.
 
 **1) Issue**: Opto-Coupler is providing unexpected results (or none at all).
 
