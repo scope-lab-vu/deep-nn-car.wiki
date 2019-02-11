@@ -13,16 +13,16 @@ There are two ways of connecting to the WiFi, (1) The Raspbian desktop version h
 Then paste the following text with appropriate changes to the identity and password fields.
     
 Network = {
-    	ssid="University Wifi"
-    	proto=RSN
-    	key_mgmt=WPA-EAP
-    	pairwise=CCMP
-    	auth_alg=OPEN
-    	eap=PEAP
-    	identity="username"
-    	password="password"
-    	phase1="peaplabel=0"
-    	phase2="auth=MSCHAPV2"
+    	ssid="University Wifi"\
+    	proto=RSN\
+    	key_mgmt=WPA-EAP\
+    	pairwise=CCMP\
+    	auth_alg=OPEN\
+    	eap=PEAP\
+    	identity="username"\
+    	password="password"\
+    	phase1="peaplabel=0"\
+    	phase2="auth=MSCHAPV2"\
     	priority=1
     } 
 
