@@ -18,5 +18,5 @@ For DeepNNCar, we present a low cost robust geometric path tracking algorithm in
 In order to update the position vector of DeepNNCar, the speed of the car must be calculated, which is accomplished using the IR Optocoupler speed sensor. After each revolution of the tire, the slot sensor is occluded which generates an interrupt. (code for this can be found at plot.py)
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/car.png" align="center" width="600" height="400">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/ClientFeedback.PNG" align="center" width="600" height="400">
 </p>
