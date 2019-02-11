@@ -8,7 +8,7 @@ The lane detection algorithm discussed for DeepNNCar is used to label an image w
 The lane detection performs the following operations sequentially on the 200x66 gray scaled image. Thus, each pixel can be represented by a value 0-255. The reason the image is gray-scaled is to improve the execution time of the following operations, Gaussian blur/white mask, Canny edge detection, Separation of regions of interest, and Hough lines transform. (an extensive explanation can be found at https://towardsdatascience.com/tutorial-build-a-lane-detector-679fd8953132)
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/car.png" align="center" width="600" height="400">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/LaneDetectionExample.PNG" align="center" width="500" height="300">
 </p>
 
 
