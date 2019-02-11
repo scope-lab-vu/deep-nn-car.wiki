@@ -19,8 +19,10 @@ The rewiring of the radio system is shown in the figure below. The integrity of 
 The actual wiring on DeepNNCar with labels are shown in the figure below. As seen the RPi3 is mounted on the top of the battery compartment, and it is powered by a portable power supply (not seen) at the rear bumper. The circuit isolating the steering servos is also shown in the figure. The IR Optocoupler is powered by RPi3, and it is also wired to GPIO21 which collects the digital output from the sensor for the RPM measurement, which is then used for speed calculation.
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/car_wiring.png" align="center" width="700" height="400">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/car_wiring.png" align="center" width="700" height="350">
 </p>
+
+
 
 
 
