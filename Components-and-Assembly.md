@@ -13,7 +13,7 @@ We have rewired the components onboard the car to be controlled by RPi3, and we 
 The rewiring of the radio system is shown in the figure below. The integrity of the original system, by in large, is maintained. The biggest difference between the original circuit schematic and DeepNNCar is the inclusion of the RPi3 and its peripherals (camera, slot-type IR speed sensor, and USB drive). The RPi3 functionally replaces the TQ Top Qualifier RC Receiver that previously generated PWM controls for the two on-board motors, although the TQ Top Qualifier's channels are still used for connection points. In addition, a voltage regulator and two parallel capacitors are used to isolate the steering servos and dampen the noise produced by the two motors. The schematic of the connections on the car are shown in the figure below:
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/Schematic.png" align="center" width="700" height="500">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/pinschematic.png" align="center" width="700" height="500">
 </p>
 
 The actual wiring on DeepNNCar with labels are shown in the figure below. As seen the RPi3 is mounted on the top of the battery compartment, and it is powered by a portable power supply (not seen) at the rear bumper. The circuit isolating the steering servos is also shown in the figure. The IR Optocoupler is powered by RPi3, and it is also wired to GPIO21 which collects the digital output from the sensor for the RPM measurement, which is then used for speed calculation.
