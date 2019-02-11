@@ -30,9 +30,16 @@ In a world of uncertainty, a variety of situations can be imagined where the per
 <p align="center">
    <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/blurexample.PNG" align="center" width="500" height="200">
 </p>
+
 The figure shows the inverse relationship between the variance of the Laplacian and the accuracy of the CNN predictor is shown. The original image (left) had an error of 0.19 degrees, the image blurred with a 5x5 Gaussian filter (middle) had an error of 3.13 degrees, and the image blurred with a 7x7 filter (right) had an error of 5.54 degrees.
 
 ***Thresholding and decision-making***: In order to gain useful information from this technique, we systematically blurred sample images to find a threshold to determine if an image was in focus or not. If an image's variance of laplacian falls below this threshold and the lane detection classifier and CNN disagree, then the steering value is not updated and the speed of DeepNNCar is reduced due to an uncertainty of the predictor's decision.
+
+<p align="center">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/BlurAnalysis.jpg" align="center" width="500" height="200">
+</p>
+A validation data set was used to analyze the relationship between steering predictor error and the variance of the laplacian. The plot shows all images whose error values exceeded 1.5 degrees and the corresponding variance of laplacian value. A variance of laplacian threshold of 155 was found to contain 90 percent of the erroneous predictions that exceeded an error of 1.5 degrees.
+
 
 
 
