@@ -19,6 +19,8 @@ The material used for building DeepNNCar is shown in table below.
 |L4940V5 voltage regulator|1|1.51|
 |Slot Type IR Optocoupler Speed Sensor Module LM393|1|5.49|
 
+You will require a mini breadboard and some male and female jumper wires (cost ~10$).
+
 These components are required to perform both manual and autonomous driving using DeepNNCar. The complete Bill of material can be found at https://docs.google.com/spreadsheets/d/1azQ_Xp9dUmQdm99CKqNXR3qQcVDEEUmMNGrfDghjG6c/edit?usp=sharing
 
 ***Setting up laptop/Desktop***:
