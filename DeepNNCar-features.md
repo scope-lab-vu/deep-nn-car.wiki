@@ -20,3 +20,18 @@ In order to update the position vector of DeepNNCar, the speed of the car must b
 <p align="center">
    <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/ClientFeedback.PNG" align="center" width="500" height="300">
 </p>
+
+***Image Quality Analysis***
+In a world of uncertainty, a variety of situations can be imagined where the performance of an e2e learning system might fail. For a CNN evaluating real-time images outdoors, that can include the occlusion of the camera due to the accumulation of condensation or dust, poor lighting conditions, or shakiness when capturing images. In such a situation, we would desire that the system responds in a way to eliminate the possibility of failure and to then retrain the CNN with the image that resulted in the failure. For DeepNNCar we present a simple computer vision approach to detect whether or not an image may result in malfunction of the CNN predictor by quantifying the blurriness of an image and then offer a solution to accommodate for the error. The different steps involved are:
+
+***1) Grayscale/gaussian blur***: Like the lane detection algorithm the captured 200x66 image is grayscaled to improve the execution time of the following transformations and a Gaussian filter is used to reduce the noise of the image. If the lane detection algorithm is also running in parallel, the execution time can be optimized by performing this transformation once before feeding the image to the two separate algorithms.
+
+***2) Variance of the laplacian***: Using the variance of the laplacian, the quality of an image can be quantified. To compute the laplacian, the laplacian kernel is convolved across the image. This filter essentially computes the 2nd derivative of the pixel intensities and is a faster computation that Sobel operator often used in edge detection. The variance of the result is then calculated. A high variance indicates an in-focus image where a low variance indicates an out-of-focus image. Intuitively, a  high variance means there were some edges and some non-edges, which would be indicative of an in-focus image while a low variance likely indicates only non-edges which would be indicative of an out-of-focus image.
+
+<p align="center">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/blurexample.PNG" align="center" width="500" height="300">
+</p>
+The figure shows the inverse relationship between the variance of the laplacian and the accuracy of the CNN predictor is shown. The original image (left) had an error of 0.19 degrees, the image blurred with a 5x5 Gaussian filter (middle) had an error of 3.13 degrees, and the image blurred with a 7x7 filter (right) had an error of 5.54 degrees.
+
+
+
