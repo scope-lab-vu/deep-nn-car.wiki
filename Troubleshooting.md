@@ -5,12 +5,11 @@ It is always advised to look for the hardware wiring onboard. It is also recomme
 
 **1) Issue**: Opto-Coupler is providing unexpected results (or none at all).
 
-**Fix**: Check to ensure that the plastic piece attached to the back right wheel passes untouched through the IR sensor. If the RPi is on, the GREEN light on the IR speed sensor should turn off and then back on as the plastic piece occludes the receptor.
+**Fix**: Check to ensure that the plastic piece attached to the back right wheel passes untouched through the IR sensor. If the RPi3 is on, the GREEN light on the IR speed sensor should turn off and then back on as the plastic piece occludes the receptor.
 
-**2) Issue**: The car suddenly stops moving even after applying PWM.
+**2) Issue**: The car suddenly stops moving even after connecting it to the power supply.
 
-**Fix**: As the battery runs low there is a voltage drop and it will not be able to run the Titan motor and the car remains unmoved even when PWM is applied. This is an indication that the battery has to be charged. At this point, we do not have any mechanism to indicate if the battery is running low.
-
+**Fix**: As the battery runs low there is a voltage drop and it will not be able to run the Titan motor and the car remains unmoved even when it is connected to power supply and the correct PWM is applied. This is an indication that the battery has to be charged. At this point, we do not have any mechanism to indicate if the battery is running low.
 
 # Software Issues
 Try to perform regular Ubuntu updates and also upgrade packages using the following commands:
@@ -33,6 +32,13 @@ Replace PORT with the address's port (by default this port will be either 5001 o
 ```
 
 Replace pid with the id of the process that appeared in the previous command. 
+
+This problem is even possible with ZMQ if you do not close the sockets correctly, then run 
+
+```
+ps
+```
+This will return all the running processes in the system and returns a PID. Make a note of the processes PID and use the kill command discussed previously.
 
 **2) Issue**: Endless blocking by TCP upon connection loss
 
