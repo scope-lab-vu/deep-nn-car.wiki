@@ -13,23 +13,23 @@ The initial boot will require the default username and password. To protect agai
 
 There are two ways of connecting to the WiFi, (1) The Raspbian desktop version has a desktop option to connect to the WiFi, (2) However, if you do not have the desktop version or you do not have a monitor, then open **wpa_supplicant.conf** (/etc/wpa_supplicant/)} with admin privileges (sudo).
 Then paste the following text with appropriate changes to the identity and password fields.
-    
+``` 
 Network = {
 
-    	ssid="University Wifi"\
-    	proto=RSN\
-    	key_mgmt=WPA-EAP\
-    	pairwise=CCMP\
-    	auth_alg=OPEN\
-    	eap=PEAP\
-    	identity="username"\
-    	password="password"\
-    	phase1="peaplabel=0"\
-    	phase2="auth=MSCHAPV2"\
+    	ssid="University Wifi"
+    	proto=RSN
+    	key_mgmt=WPA-EAP
+    	pairwise=CCMP
+    	auth_alg=OPEN
+    	eap=PEAP
+    	identity="username"
+    	password="password"
+    	phase1="peaplabel=0"
+    	phase2="auth=MSCHAPV2"
     	priority=1
 
     } 
-
+```
 Follow any one of the above steps to configure the WiFi on RPi3. 
 
 ***Enabling SSH***
