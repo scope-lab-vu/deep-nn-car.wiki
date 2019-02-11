@@ -34,13 +34,15 @@ Replace PORT with the address's port (by default this port will be either 5001 o
 
 Replace pid with the id of the process that appeared in the previous command. 
 
-**2) Issue**: TCP dropping packets or never reconnects
+**2) Issue**: Endless blocking by TCP upon connection loss
 
-**Fix**: Sometimes TCP will drop packets or will block and never reconnect depending on the network you are connected to. So, the best solution is to use ZMQ, which has some functions that can be used to reconnect in case of lost connection. We are refactoring all of our scripts to use ZMQ.
+**Fix**: Sometimes TCP will endlessly block and never reconnect depending on the network you are connected to. The best solution to this problem is to use ZMQ, which has some functions that can be used to reconnect in case of lost connection.
+Please look at the ZMQ manual to understand ZMQ http://zguide.zeromq.org/page:all
+We are refactoring all of our scripts to use ZMQ.
 
 **3) Issue**: SSH connection drops
 
-**Fix**: It is possible to lose the ssh connection while running the scripts, there are some solutions available at https://sysadmincasts.com/episodes/39-cli-monday-how-to-keep-your-ssh-sessions-alive which can improve the ssh performance. However, we advocate to run your scripts as systemd services. Tutorial on systemd service can be found at 
+**Fix**: It is possible to lose the ssh connection while running the scripts, there are some solutions available at https://sysadmincasts.com/episodes/39-cli-monday-how-to-keep-your-ssh-sessions-alive which can improve the ssh performance. However, we advocate running your scripts as systemd services. Tutorial on systemd service can be found at 
 https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units
 
 Any other issues, kindly reach out at 
