@@ -43,4 +43,8 @@ Replace pid with the id of the process that appeared in the previous command.
 **Fix**: It is possible to lose the ssh connection while running the scripts, there are some solutions available at https://sysadmincasts.com/episodes/39-cli-monday-how-to-keep-your-ssh-sessions-alive which can improve the ssh performance. However, we advocate to run your scripts as systemd services. Tutorial on systemd service can be found at 
 https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units
 
-Any other issues, reach out to matthew.p.burruss@vanderbilt.edu
+Any other issues, kindly reach out at 
+```
+shreyas.ramakrishna@vanderbilt.edu 
+matthew.p.burruss@vanderbilt.edu
+```
