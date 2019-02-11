@@ -1,2 +1,1 @@
-Four acceleration protocols are currently supported by DeepNNcar and executed by the client. This adds a level of security to ensure constant connectivity between the RPi and the client. These protocols can be selected by setting the appropriate boolean flag **True** in Controller.py. All protocols are subject to the following constraint.
-% ACC%5Cin%5BACC_0-R%2CACC_0%2BF%5D
+Four acceleration protocols are currently supported by DeepNNcar and executed by the client. This adds a level of security to ensure constant connectivity between the RPi and the client. These protocols can be selected by setting the appropriate boolean flag **True** in Controller.py. All protocols are subject to the following constraint. ACC%5Cin%5BACC_0-R%2CACC_0%2BF%5D
