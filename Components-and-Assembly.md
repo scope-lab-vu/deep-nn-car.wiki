@@ -19,11 +19,16 @@ The material used for building DeepNNCar is shown in table below.
 |L4940V5 voltage regulator|1|1.51|
 |Slot Type IR Optocoupler Speed Sensor Module LM393|1|5.49|
 
+These components are required to perform both manual and autonomous driving using DeepNNCar. The complete Bill of material can be found at https://docs.google.com/spreadsheets/d/1azQ_Xp9dUmQdm99CKqNXR3qQcVDEEUmMNGrfDghjG6c/edit?usp=sharing
+
+***Setting up laptop/Desktop***:
+In addition to the components for DeepNNCar, you will also need a laptop/desktop with windows, and a virtual machine (VM) installation with Ubuntu 18.04. This device serves two purpose (1) to configure the RPi3 you will need a monitor, keyboard and mouse along with an HDMI cable, (2) it is used to display real-time statistics of the car. Installation of required software packages will be discussed in the future sections.
+
 # Anatomy of DeepNNCar
 DeepNNCar is built upon the chassis of Traxxas Slash 2WD 1/10 Scale RC car. The RC car has two onboard motors, a servomotor for steering control and a Titan 12T 550 motor for motive force, which are powered by an 8.4volts NiMH battery which connects to the Traxxas XL5 Electronic Speed Control (ESC) unit which allows high current handling. The RC controller communicates to the TQ Top Qualifier 2.4 GHz receiver, which controls the two motors via PWM. The chassis and components of Traxxas slash are shown in the figure below.
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/traxxas.png" align="center" width="500" height="300">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/traxxas.png" align="center" width="600" height="300">
 </p>
 
 The Electronic Speed Controller (ESC) allows voltage isolation and high current handling to separate the Titan 12T 550 motor voltage requirements from the rest of the system's requirements (5V) including that of the steering servos. The TQ Top Qualifier 2.4 GHz receiver is a Pulse Width Modulation (PWM) controller that translates the radio signals into digital steering and acceleration controls.
