@@ -43,6 +43,8 @@ It is recommended to use ubuntu xenial 16.04/ 18.04 for the remote desktop using
 
 Now type in the above command in a remote desktop terminal using the appropriate username and IP address of the RPi3. By default, **username** is "pi". You should then be prompted to enter the password for the "pi" login. By default, this **password** is "raspberry"; however, for security reasons this password should be changed.
 
+Instructions for other software installation can be found at [DeepNNCar Home](https://github.com/scope-lab-vu/deep-nn-car/wiki)
+
 # Installations on the client
 
 ***Installing Ubuntu on Virtual Machine***
