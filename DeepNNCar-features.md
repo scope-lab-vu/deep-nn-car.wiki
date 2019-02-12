@@ -14,7 +14,7 @@ The lane detection performs the following operations sequentially on the 200x66 
 # 2D path tracking
 For DeepNNCar, we present a low cost robust geometric path tracking algorithm in which a fog computer can reconstruct the path that DeepNNCar has taken in real time. Using this information, the fog computer can provide additional safety information if it has knowledge of the global environment, a scenario common in industrial uses of autonomous robots.
 
-In order to update the position vector of DeepNNCar, the speed of the car must be calculated, which is accomplished using the IR Optocoupler speed sensor. After each revolution of the tire, the slot sensor is occluded which generates an interrupt. (code for this can be found at plot.py)
+In order to update the position vector of DeepNNCar, the speed of the car must be calculated, which is accomplished using the IR Optocoupler speed sensor. After each revolution of the tire, the slot sensor is occluded which generates an interrupt. (code for this can be found at [plotTool.py](https://github.com/scope-lab-vu/deep-nn-car/blob/master/DataCollection/Client/plotTool.py))
 
 <p align="center">
    <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/ClientFeedback.PNG" align="center" width="400" height="300">
