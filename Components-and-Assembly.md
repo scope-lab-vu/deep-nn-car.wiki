@@ -32,7 +32,7 @@ In addition to the components for DeepNNCar, you will also need a laptop/desktop
 DeepNNCar is built upon the chassis of Traxxas Slash 2WD 1/10 Scale RC car. The RC car has two onboard motors, a servomotor for steering control and a Titan 12T 550 motor for motive force, which are powered by an 8.4volts NiMH battery which connects to the Traxxas XL5 Electronic Speed Control (ESC) unit which allows high current handling. The RC controller communicates to the TQ Top Qualifier 2.4 GHz receiver, which controls the two motors via PWM. The chassis and components of Traxxas slash are shown in the figure below.
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/traxxas.png" align="center" width="600" height="350">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/traxxas.png" align="center" width="700" height="350">
 </p>
 
 The Electronic Speed Controller (ESC) allows voltage isolation and high current handling to separate the Titan 12T 550 motor voltage requirements from the rest of the system's requirements (5V) including that of the steering servos. The TQ Top Qualifier 2.4 GHz receiver is a Pulse Width Modulation (PWM) controller that translates the radio signals into digital steering and acceleration controls.
@@ -44,13 +44,13 @@ We have rewired the components onboard the car to be controlled by RPi3, and we 
 The rewiring of the radio system is shown in the figure below. The integrity of the original system, by in large, is maintained. The biggest difference between the original circuit schematic and DeepNNCar is the inclusion of the RPi3 and its peripherals (camera, slot-type IR speed sensor, and USB drive). The RPi3 functionally replaces the TQ Top Qualifier RC Receiver that previously generated PWM controls for the two onboard motors, although the TQ Top Qualifier's channels are still used for connection points. In addition, a voltage regulator and two parallel capacitors are used to isolate the steering servos and dampen the noise produced by the two motors. The schematic of the connections on the car are shown in the figure below:
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/Circuit.png" align="center" width="700" height="500">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/Circuit.png" align="center" width="750" height="450">
 </p>
 
 The actual wiring on DeepNNCar with labels are shown in the figure below. As seen the RPi3 is mounted on the top of the battery compartment, and it is powered by a portable power supply (not seen) at the rear bumper. The circuit isolating the steering servos is also shown in the figure. The IR Optocoupler is powered by RPi3, and it is also wired to GPIO21 which collects the digital output from the sensor for the RPM measurement, which is then used for speed calculation.
 
 <p align="center">
-   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/car_wiring.png" align="center" width="600" height="350">
+   <img src="https://github.com/scope-lab-vu/deep-nn-car/blob/master/images/car_wiring.png" align="center" width="600" height="325">
 </p>
 
 # Sensors on DeepNNCar
