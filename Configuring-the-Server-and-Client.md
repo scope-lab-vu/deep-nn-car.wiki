@@ -11,7 +11,7 @@ The initial boot will require the default username and password. To protect agai
 
 ***Connecting to WPA-Enterprise***
 
-There are two ways of connecting to the WiFi, (1) The Raspbian desktop version has a desktop option to connect to the WiFi, (2) However, if you do not have the desktop version or you do not have a monitor, then open **wpa_supplicant.conf** (/etc/wpa_supplicant/)} with admin privileges (sudo).
+There are two ways of connecting to the WiFi, (1) The Raspbian desktop version has a desktop option to connect to the WiFi, sometimes this is not visible directly on the desktop. Then open a new terminal and type **sudo raspi-config**, this will open a config window, then from this select **network option**, and then enter the Wifi SSID and password, (2) However, if you do not have the desktop version or you do not have a monitor, then open **wpa_supplicant.conf** (/etc/wpa_supplicant/)} with admin privileges (sudo).
 Then paste the following text with appropriate changes to the identity and password fields.
 ``` 
 Network = {
